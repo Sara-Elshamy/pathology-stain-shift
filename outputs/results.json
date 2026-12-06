@@ -1,0 +1,128 @@
+{
+ "data": {
+  "train": 89996,
+  "val_same_center": 10004,
+  "test_new_center": 7180
+ },
+ "baseline": {
+  "val_acc": 0.977,
+  "test_acc": 0.8675,
+  "val_ece": 0.0096,
+  "test_ece": 0.0559,
+  "temperature": 0.848,
+  "test_ece_after_temp": 0.0699,
+  "test_mean_confidence": 0.9374,
+  "test_acc_at_coverage": {
+   "100%": 0.8675,
+   "90%": 0.9054,
+   "80%": 0.9312,
+   "70%": 0.9532,
+   "50%": 0.9766
+  },
+  "test_recall_by_class": {
+   "adipose": 0.928,
+   "background": 1.0,
+   "debris": 0.463,
+   "lymphocytes": 0.95,
+   "mucus": 0.824,
+   "smooth muscle": 0.807,
+   "normal mucosa": 0.906,
+   "stroma": 0.496,
+   "tumor epithelium": 0.95
+  },
+  "test_top_confusions": [
+   [
+    "debris",
+    "smooth muscle",
+    144
+   ],
+   [
+    "stroma",
+    "debris",
+    90
+   ],
+   [
+    "adipose",
+    "smooth muscle",
+    89
+   ],
+   [
+    "mucus",
+    "background",
+    80
+   ],
+   [
+    "mucus",
+    "adipose",
+    78
+   ]
+  ]
+ },
+ "stain_jitter": {
+  "val_acc": 0.9408,
+  "test_acc": 0.9249,
+  "val_ece": 0.018,
+  "test_ece": 0.0083,
+  "temperature": 0.878,
+  "test_ece_after_temp": 0.0103,
+  "test_mean_confidence": 0.9327,
+  "test_acc_at_coverage": {
+   "100%": 0.9249,
+   "90%": 0.9667,
+   "80%": 0.9847,
+   "70%": 0.9928,
+   "50%": 0.9978
+  },
+  "test_recall_by_class": {
+   "adipose": 0.987,
+   "background": 1.0,
+   "debris": 0.873,
+   "lymphocytes": 0.981,
+   "mucus": 0.974,
+   "smooth muscle": 0.804,
+   "normal mucosa": 0.924,
+   "stroma": 0.613,
+   "tumor epithelium": 0.916
+  },
+  "test_top_confusions": [
+   [
+    "smooth muscle",
+    "stroma",
+    105
+   ],
+   [
+    "stroma",
+    "smooth muscle",
+    98
+   ],
+   [
+    "tumor epithelium",
+    "debris",
+    38
+   ],
+   [
+    "stroma",
+    "debris",
+    36
+   ],
+   [
+    "tumor epithelium",
+    "normal mucosa",
+    35
+   ]
+  ]
+ },
+ "domain_classifier_auc": 0.8926,
+ "mean_rgb": {
+  "train_center": [
+   0.741,
+   0.535,
+   0.707
+  ],
+  "new_center": [
+   0.727,
+   0.535,
+   0.709
+  ]
+ }
+}
